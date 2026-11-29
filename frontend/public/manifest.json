@@ -1,0 +1,18 @@
+{
+  "name": "SudipsOS Dealership Cockpit",
+  "short_name": "SudipsOS",
+  "description": "Automotive Dealership Command Cockpit, VAHAN Intelligence & Revenue Radar",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060b16",
+  "theme_color": "#0284c7",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

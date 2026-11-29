@@ -1,0 +1,6 @@
+.venv/
+node_modules/
+*.db
+.env
+google_credentials.json
+uploads/

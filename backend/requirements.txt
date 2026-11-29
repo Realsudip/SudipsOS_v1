@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+gunicorn
+sqlalchemy
+psycopg2-binary
+pydantic
+python-multipart
+passlib[bcrypt]
+bcrypt==4.0.1
+pyjwt
+pandas
+openpyxl
+requests
+gspread
+google-auth
