@@ -42,7 +42,7 @@ app = FastAPI(title="SudipsOS v1 — Dealership Operating System", version="1.0.
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
-    allow_credentials=True,
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
